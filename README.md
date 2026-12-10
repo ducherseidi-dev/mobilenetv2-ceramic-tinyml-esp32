@@ -11,7 +11,7 @@ O conjunto de dados binário contém **4.572 imagens** balanceadas (50% por clas
 As imagens de entrada são redimensionadas para $96\times96$ píxeis (*Fit shortest axis*) e convertidas para escala de cinza, reduzindo o vetor de entrada de 27.648 (RGB) para 9.216 atributos. Veja os detalhes em [dados/README.md](dados/README.md).
 
 <p align="center">
-  <img src="docs/imagens/impulse_pipeline.jpg" alt="Fluxo de processamento Impulse" width="90%">
+  <img src="docs/imagens/impulse_pipeline.png" alt="Fluxo de processamento Impulse" width="90%">
 </p>
 
 ## Avaliação e estimativa para ESP32-S3
